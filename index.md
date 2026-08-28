@@ -12,7 +12,7 @@ code snippet
 <p>Paragraph</p>
 
 <dl>
-  <dt>test (verb)<dt><dd>To verify that a feature works as expected.</dd>
+  <dt>test (verb)</dt><dd>To verify that a feature works as expected.</dd>
   <dt>learn (verb)</dt><dd>To acquire knowledge or skills.</dd>
 </dl>
 
